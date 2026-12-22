@@ -1,0 +1,7 @@
+.venv
+__pycache__
+
+# in case you use pyinstaller
+dist/
+build/
+*.spec
